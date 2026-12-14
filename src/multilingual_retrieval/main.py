@@ -1,6 +1,17 @@
+from multilingual_retrieval.data_loader import load_documents
+
+
 def main():
-    print("Multilingual NLP & Cross-Lingual Semantic Retrieval Engine")
-    print("Project initialized successfully!")
+    documents = load_documents()
+
+    print(f"Total documents loaded: {len(documents)}")
+
+    for document in documents:
+        print(
+            document["doc_id"],
+            document["language"],
+            document["text"],
+        )
 
 
 if __name__ == "__main__":
