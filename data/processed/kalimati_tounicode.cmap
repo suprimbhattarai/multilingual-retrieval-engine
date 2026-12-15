@@ -1,0 +1,149 @@
+/CIDInit /ProcSet findresource begin
+39 dict begin
+begincmap
+/CIDSystemInfo
+<< /Registry (Adobe)
+/Ordering (UCS)
+/Supplement 0
+>> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<0000> <FFFF>
+endcodespacerange
+1 beginbfchar
+<0003> <0020>
+endbfchar
+1 beginbfrange
+<000A> <000B> <0028>
+endbfrange
+1 beginbfchar
+<000E> <002C>
+endbfchar
+1 beginbfrange
+<0010> <001B> <002E>
+endbfrange
+1 beginbfchar
+<0040> <0964>
+endbfchar
+1 beginbfrange
+<0042> <004B> <0966>
+endbfrange
+1 beginbfchar
+<0051> <094D>
+endbfchar
+11 beginbfrange
+<005B> <005B> [<0925>]
+<005C> <0062> <0905>
+<0066> <0067> <090F>
+<006A> <006B> <0913>
+<0080> <0082> <0915>
+<0083> <0083> [<0930094D>]
+<0084> <0092> <0919>
+<0093> <0093> [<093F>]
+<0094> <0096> <092A>
+<0097> <0097> [<093F>]
+<0098> <009A> <092E>
+endbfrange
+1 beginbfchar
+<009B> <0932>
+endbfchar
+8 beginbfrange
+<009D> <009E> [<0935> <093F>]
+<009F> <00A0> <0937>
+<00A1> <00A3> [<093F> <093F> <091C094D091E>]
+<00C8> <00CD> [<0915094D> <0924> <0917094D> <0918094D> <0919094D> <091A094D>]
+<00CF> <00E0> [<091C094D> <091D094D> <091E094D> <091F094D> <0920094D> <0921094D> <09280947> <0923094D> <0924094D> <094D> <0926094D0935> <0927094D> <0928094D> <092A094D> <092B094D> <094D> <092D094D> <0020>]
+<00E2> <00E3> [<0930094D> <0932>]
+<00E5> <00E8> [<0935094D> <0936094D> <0937094D> <0938094D>]
+<0110> <0112> [<0915094D0930> <0916094D0930> <0917094D0930>]
+endbfrange
+3 beginbfchar
+<011A> <091F094D0930>
+<011C> <0921094D0930>
+<011F> <0924094D0930>
+endbfchar
+1 beginbfrange
+<0121> <0122> [<0926094D0930> <0930>]
+endbfrange
+8 beginbfchar
+<0124> <092A094D0930>
+<0126> <093F>
+<0128> <092E094D0930>
+<012E> <0936094D0930>
+<0130> <0938094D0930>
+<015E> <091B094D0930094D>
+<01A0> <0915094D0924>
+<01A3> <093F>
+endbfchar
+2 beginbfrange
+<01A7> <01A8> <0926094D0926>
+<01AD> <01AF> [<0926094D092F> <0926094D0935> <092A094D0924>]
+endbfrange
+1 beginbfchar
+<01B1> <0936094D091A>
+endbfchar
+2 beginbfrange
+<01B3> <01B3> [<0936094D0935>]
+<01B4> <01B5> <0937094D091F>
+endbfrange
+4 beginbfchar
+<01B6> <093F>
+<01BB> <0939094D092F>
+<01CB> <0919094D0915>
+<01CD> <0919094D0917>
+endbfchar
+1 beginbfrange
+<01CF> <01D5> [<0928094D0928> <0930> <0926> <0939> <0928> <0936> <0941>]
+endbfrange
+3 beginbfchar
+<01D7> <0942>
+<01D9> <0943>
+<01FA> <09260943>
+endbfchar
+1 beginbfrange
+<01FD> <01FE> <09300941>
+endbfrange
+1 beginbfchar
+<01FF> <09390943>
+endbfchar
+1 beginbfrange
+<0221> <0224> [<093E> <0940> <0940> <0940>]
+endbfrange
+1 beginbfchar
+<0227> <0940>
+endbfchar
+1 beginbfrange
+<022A> <022B> <094B>
+endbfrange
+1 beginbfchar
+<022C> <0903>
+endbfchar
+3 beginbfrange
+<022F> <0230> <0947>
+<0231> <0232> [<093E0901> <0902>]
+<0236> <0237> <0947>
+endbfrange
+1 beginbfchar
+<0238> <0940>
+endbfchar
+4 beginbfrange
+<023D> <023E> [<0940> <094B>]
+<0245> <0245> [<09470902>]
+<0246> <0247> <09480901>
+<024A> <024B> <094C0901>
+endbfrange
+3 beginbfchar
+<024D> <0902>
+<0261> <094C0902>
+<029E> <0915094D0915>
+endbfchar
+3 beginbfrange
+<02A3> <02A4> <091F094D091F>
+<02AA> <02AC> [<092F> <091F094D092F> <0920094D>]
+<02B6> <02B7> [<091E094D091A> <091E094D091C>]
+endbfrange
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end

@@ -1,0 +1,272 @@
+[
+    {
+        "section": "driving_licence",
+        "description": "Chapter 4 - Driving licence provisions",
+        "pdf_page_number": 15,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driving_licence\\page_015.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_015.png",
+        "character_count": 1444,
+        "has_extractable_text": true
+    },
+    {
+        "section": "driving_licence",
+        "description": "Chapter 4 - Driving licence provisions",
+        "pdf_page_number": 16,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driving_licence\\page_016.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_016.png",
+        "character_count": 1530,
+        "has_extractable_text": true
+    },
+    {
+        "section": "driving_licence",
+        "description": "Chapter 4 - Driving licence provisions",
+        "pdf_page_number": 17,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driving_licence\\page_017.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_017.png",
+        "character_count": 1594,
+        "has_extractable_text": true
+    },
+    {
+        "section": "driving_licence",
+        "description": "Chapter 4 - Driving licence provisions",
+        "pdf_page_number": 18,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driving_licence\\page_018.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_018.png",
+        "character_count": 1556,
+        "has_extractable_text": true
+    },
+    {
+        "section": "driver_conductor_duties",
+        "description": "Rule 58 - Driver and conductor duties",
+        "pdf_page_number": 36,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driver_conductor_duties\\page_036.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_036.png",
+        "character_count": 1213,
+        "has_extractable_text": true
+    },
+    {
+        "section": "driver_conductor_duties",
+        "description": "Rule 58 - Driver and conductor duties",
+        "pdf_page_number": 37,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\driver_conductor_duties\\page_037.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_037.png",
+        "character_count": 1278,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signals",
+        "description": "Rule 60 - Traffic signals",
+        "pdf_page_number": 38,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signals\\page_038.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_038.png",
+        "character_count": 1701,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 184,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_184.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_184.png",
+        "character_count": 675,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 185,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_185.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_185.png",
+        "character_count": 649,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 186,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_186.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_186.png",
+        "character_count": 952,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 187,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_187.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_187.png",
+        "character_count": 922,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 188,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_188.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_188.png",
+        "character_count": 817,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 189,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_189.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_189.png",
+        "character_count": 814,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 190,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_190.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_190.png",
+        "character_count": 601,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 191,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_191.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_191.png",
+        "character_count": 813,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 192,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_192.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_192.png",
+        "character_count": 776,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 193,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_193.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_193.png",
+        "character_count": 785,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 194,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_194.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_194.png",
+        "character_count": 816,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 195,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_195.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_195.png",
+        "character_count": 802,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 196,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_196.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_196.png",
+        "character_count": 773,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 197,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_197.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_197.png",
+        "character_count": 779,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 198,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_198.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_198.png",
+        "character_count": 802,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 199,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_199.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_199.png",
+        "character_count": 724,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 200,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_200.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_200.png",
+        "character_count": 782,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 201,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_201.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_201.png",
+        "character_count": 708,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 202,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_202.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_202.png",
+        "character_count": 649,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 203,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_203.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_203.png",
+        "character_count": 797,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 204,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_204.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_204.png",
+        "character_count": 761,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 205,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_205.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_205.png",
+        "character_count": 584,
+        "has_extractable_text": true
+    },
+    {
+        "section": "traffic_signs_schedule_63",
+        "description": "Schedule 63 - Traffic signs",
+        "pdf_page_number": 206,
+        "text_file": "data\\processed\\selected_rules\\raw_text\\traffic_signs_schedule_63\\page_206.txt",
+        "image_file": "data\\processed\\selected_rules\\page_images\\page_206.png",
+        "character_count": 281,
+        "has_extractable_text": true
+    }
+]
