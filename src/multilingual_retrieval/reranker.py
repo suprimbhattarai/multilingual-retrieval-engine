@@ -4,9 +4,9 @@ MODEL_NAME = "BAAI/bge-reranker-v2-m3"
 
 
 class CrossEncoderReranker:
+    """Rerank retrieved documents using a cross-encoder model."""
 
     def __init__(self, model_name: str = MODEL_NAME):
-
         print(f"Loading reranker: {model_name}")
 
         self.model = CrossEncoder(
@@ -30,6 +30,10 @@ class CrossEncoderReranker:
         if not documents:
             return []
 
+        for document in documents:
+            if "text" not in document:
+                raise ValueError("Every document must contain a 'text' field")
+
         pairs = [(query, document["text"]) for document in documents]
 
         scores = self.model.predict(pairs)
@@ -37,10 +41,8 @@ class CrossEncoderReranker:
         results = []
 
         for document, score in zip(documents, scores):
-
             result = document.copy()
             result["rerank_score"] = float(score)
-
             results.append(result)
 
         results.sort(

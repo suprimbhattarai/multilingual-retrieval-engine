@@ -56,6 +56,8 @@ class BM25Retriever:
 
         scores = self.model.get_scores(query_tokens)
 
+        scores = self.model.get_scores(query_tokens)
+
         ranked_indices = sorted(
             range(len(scores)),
             key=lambda index: scores[index],
@@ -64,7 +66,12 @@ class BM25Retriever:
 
         results = []
 
-        for index in ranked_indices[:top_k]:
+        for index in ranked_indices:
+
+            # Ignore documents with no matching relevance score.
+            if scores[index] <= 0:
+                continue
+
             document = self.documents[index]
 
             results.append(
@@ -72,8 +79,14 @@ class BM25Retriever:
                     "doc_id": document["doc_id"],
                     "language": document["language"],
                     "text": document["text"],
+                    "source": document.get("source"),
+                    "section": document.get("section"),
+                    "page_number": document.get("page_number"),
                     "score": float(scores[index]),
                 }
             )
+
+            if len(results) >= top_k:
+                break
 
         return results

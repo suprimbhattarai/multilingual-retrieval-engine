@@ -1,0 +1,12 @@
+{"query_id":"q001_en","intent_id":"i001","language":"en","text":"What are the duties and responsibilities of a driver?"}
+{"query_id":"q001_ne","intent_id":"i001","language":"ne","text":"चालकको काम, कर्तव्य र जिम्मेवारी के के हुन्?"}
+{"query_id":"q001_latn","intent_id":"i001","language":"ne-Latn","text":"Chalak ko kaam, kartabya ra jimmedari ke ke hun?"}
+{"query_id":"q001_mixed","intent_id":"i001","language":"mixed","text":"Driver ko duties ra responsibilities ke ke hun?"}
+{"query_id":"q002_en","intent_id":"i002","language":"en","text":"What are the rules and requirements for obtaining a driving licence?"}
+{"query_id":"q002_ne","intent_id":"i002","language":"ne","text":"सवारी चालक अनुमतिपत्र प्राप्त गर्न के कस्ता नियम र आवश्यकताहरू छन्?"}
+{"query_id":"q002_latn","intent_id":"i002","language":"ne-Latn","text":"Sawari chalak anumati patra lina ke kasta niyam ra awasyaktaharu chan?"}
+{"query_id":"q002_mixed","intent_id":"i002","language":"mixed","text":"Driving licence lina ke ke rules ra requirements pura garnu parchha?"}
+{"query_id":"q003_en","intent_id":"i003","language":"en","text":"What do traffic signals mean, and how should drivers follow them?"}
+{"query_id":"q003_ne","intent_id":"i003","language":"ne","text":"ट्राफिक संकेतहरूको अर्थ के हो र चालकले तिनको पालना कसरी गर्नुपर्छ?"}
+{"query_id":"q003_latn","intent_id":"i003","language":"ne-Latn","text":"Traffic sanket haruko artha ke ho ra chalakle tiniharuko palana kasari garnuparchha?"}
+{"query_id":"q003_mixed","intent_id":"i003","language":"mixed","text":"Traffic signals ko meaning ke ho ra driver le kasari follow garnu parchha?"}

@@ -18,10 +18,10 @@ class DenseRetriever:
 
         self.model = SentenceTransformer(MODEL_NAME)
 
-        # E5 requires passage: prefix for document embeddings.
+        # Prepare document passages using the E5 passage prefix.
         passages = [f"passage: {document['text']}" for document in documents]
 
-        # Convert documents into numerical vectors.
+        # Convert documents into normalized numerical embeddings.
         embeddings = self.model.encode(
             passages,
             normalize_embeddings=True,
@@ -34,14 +34,16 @@ class DenseRetriever:
             dtype=np.float32,
         )
 
-        # Create FAISS index using cosine similarity.
+        # Create FAISS index using inner product.
+        # With normalized vectors, inner product = cosine similarity.
         dimension = embeddings.shape[1]
 
         self.index = faiss.IndexFlatIP(dimension)
 
         self.index.add(embeddings)
 
-        print(f"Indexed {self.index.ntotal} documents")
+        print(f"Embedding dimension: {dimension}")
+        print(f"Indexed documents: {self.index.ntotal}")
 
     def search(self, query: str, top_k: int = 5) -> list[dict]:
 
@@ -51,7 +53,7 @@ class DenseRetriever:
         if top_k <= 0:
             raise ValueError("top_k must be greater than zero")
 
-        # E5 requires query: prefix for search queries.
+        # E5 query prefix.
         query_embedding = self.model.encode(
             [f"query: {query}"],
             normalize_embeddings=True,
@@ -84,6 +86,9 @@ class DenseRetriever:
                     "doc_id": document["doc_id"],
                     "language": document["language"],
                     "text": document["text"],
+                    "source": document.get("source"),
+                    "section": document.get("section"),
+                    "page_number": document.get("page_number"),
                     "score": float(score),
                 }
             )
