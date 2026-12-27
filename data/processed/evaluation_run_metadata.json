@@ -1,0 +1,17 @@
+{
+  "completed_at_utc": "2026-12-27T05:29:52.812158+00:00",
+  "python_version": "3.12.3",
+  "document_count": 30,
+  "query_count": 12,
+  "top_k": 5,
+  "candidate_k": 10,
+  "rrf_constant": 60,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "methods": [
+    "BM25",
+    "Dense",
+    "Hybrid",
+    "Hybrid+Reranker"
+  ]
+}

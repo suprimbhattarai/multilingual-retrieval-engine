@@ -1,17 +1,25 @@
 import json
+import platform
 import statistics
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
-from multilingual_retrieval.data_loader import (
-    load_documents,
-    TRAFFIC_DOCUMENTS_PATH,
-)
 from multilingual_retrieval.bm25 import BM25Retriever
-from multilingual_retrieval.dense_retriever import DenseRetriever
-from multilingual_retrieval.hybrid_retriever import reciprocal_rank_fusion
-from multilingual_retrieval.reranker import CrossEncoderReranker
+from multilingual_retrieval.data_loader import (
+    TRAFFIC_DOCUMENTS_PATH,
+    load_documents,
+)
+from multilingual_retrieval.dense_retriever import (
+    DenseRetriever,
+    MODEL_NAME as EMBEDDING_MODEL_NAME,
+)
 from multilingual_retrieval.evaluation import evaluate_ranking
+from multilingual_retrieval.hybrid_retriever import reciprocal_rank_fusion
+from multilingual_retrieval.reranker import (
+    CrossEncoderReranker,
+    MODEL_NAME as RERANKER_MODEL_NAME,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -76,7 +84,7 @@ def load_qrels():
         if doc_id in qrels[query_id]:
             raise ValueError(f"Duplicate qrel: {query_id}, {doc_id}")
 
-        if not isinstance(relevance, int) or relevance < 0:
+        if type(relevance) is not int or relevance < 0:
             raise ValueError(f"Invalid relevance grade: {relevance}")
 
         qrels[query_id][doc_id] = relevance
@@ -195,6 +203,25 @@ def save_results(results):
         writer.writerows(results)
 
     print(f"\nDetailed results saved to: {output_path}")
+
+    metadata = {
+        "completed_at_utc": datetime.now(timezone.utc).isoformat(),
+        "python_version": platform.python_version(),
+        "document_count": len(load_documents(TRAFFIC_DOCUMENTS_PATH)),
+        "query_count": len(load_queries()),
+        "top_k": TOP_K,
+        "candidate_k": CANDIDATE_K,
+        "rrf_constant": 60,
+        "embedding_model": EMBEDDING_MODEL_NAME,
+        "reranker_model": RERANKER_MODEL_NAME,
+        "methods": ["BM25", "Dense", "Hybrid", "Hybrid+Reranker"],
+    }
+    metadata_path = PROJECT_ROOT / "data" / "processed" / "evaluation_run_metadata.json"
+    metadata_path.write_text(
+        json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Run metadata saved to: {metadata_path}")
 
 
 def main():

@@ -55,3 +55,16 @@ def test_reject_empty_query():
 
     with pytest.raises(ValueError):
         retriever.search("   ")
+
+
+def test_bm25_uses_reviewed_romanized_query_expansion():
+    documents = [
+        {
+            "doc_id": "doc_ne",
+            "language": "ne",
+            "text": "सवारी चालक सम्बन्धी नियम",
+            "source": "manual",
+        }
+    ]
+    results = BM25Retriever(documents).search("sawari chalak niyam")
+    assert results[0]["doc_id"] == "doc_ne"

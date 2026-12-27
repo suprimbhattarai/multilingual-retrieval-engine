@@ -1,11 +1,11 @@
-from multilingual_retrieval.data_loader import (
-    load_documents,
-    TRAFFIC_DOCUMENTS_PATH,
-)
-from multilingual_retrieval.hybrid_retriever import reciprocal_rank_fusion
 from multilingual_retrieval.bm25 import BM25Retriever
-from multilingual_retrieval.reranker import CrossEncoderReranker
+from multilingual_retrieval.data_loader import (
+    TRAFFIC_DOCUMENTS_PATH,
+    load_documents,
+)
 from multilingual_retrieval.dense_retriever import DenseRetriever
+from multilingual_retrieval.hybrid_retriever import reciprocal_rank_fusion
+from multilingual_retrieval.reranker import CrossEncoderReranker
 
 
 def display_results(title, results, score_field):

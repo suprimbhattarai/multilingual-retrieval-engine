@@ -82,3 +82,9 @@ models/
 # ==========================================
 .DS_Store
 Thumbs.db
+
+# Local experiment outputs and caches
+*.pkl
+*.npy
+*.npz
+.DS_Store
