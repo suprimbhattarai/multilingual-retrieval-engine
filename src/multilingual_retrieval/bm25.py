@@ -56,7 +56,7 @@ class BM25Retriever:
 
         scores = self.model.get_scores(query_tokens)
 
-        scores = self.model.get_scores(query_tokens)
+        query_token_set = set(query_tokens)
 
         ranked_indices = sorted(
             range(len(scores)),
@@ -68,8 +68,10 @@ class BM25Retriever:
 
         for index in ranked_indices:
 
-            # Ignore documents with no matching relevance score.
-            if scores[index] <= 0:
+            # Only return documents containing at least one query token.
+            document_tokens = set(self.tokenized_documents[index])
+
+            if not query_token_set.intersection(document_tokens):
                 continue
 
             document = self.documents[index]
